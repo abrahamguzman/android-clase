@@ -17,14 +17,12 @@ public class AppEtiquetasActivity extends AppCompatActivity {
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_app_etiquetas);
 
-        /*
         TextView etiqueta = findViewById(R.id.etiqueta1);
         String texto = etiqueta.getText().toString();
         texto += "123";
 
         etiqueta.setText(texto);
         etiqueta.setBackgroundColor(Color.BLUE);
-        */
 
         EditText editText = findViewById(R.id.editText);
         editText.setOnKeyListener((v, keyCode, event) -> {
