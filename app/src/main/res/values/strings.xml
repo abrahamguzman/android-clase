@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="welcome_message">Bienvenid@ a nuestra aplicación!</string>
+
+    <!-- Recursos para MainActivityCuadro -->
+    <string name="btn_ver_mensaje">Ver Mensaje</string>
+    <string name="dialog_title">Mensaje</string>
+    <string name="dialog_message">¿Quieres ver el mensaje?</string>
+    <string name="toast_message">Hola, hola Caracola</string>
+    <string name="title_activity_main_cuadro_kotlin">MainActivityCuadroKotlin</string>
+
+    <string name="pregunta">¿Qué sistema operativo prefieres para tu móvil?</string>
+    <string name="aceptar">Aceptar</string>
+
+    <!-- botones radio -->
+    <string name="android">Android</string>
+    <string name="ios">IOS</string>
+    <string name="windows">Wndows Mobile</string>
+    <string name="simbian">Simbian</string>
+    <string name="otros">Otros</string>
+
+    <!-- respuesta botones radio -->
+    <string name="res_android">Es una plataforma de código abierto</string>
+    <string name="res_ios">Es una plataforma móvil de la multinaiconal AppleInc</string>
+    <string name="res_windows">Es un sistema operativo desarrollado por Microsoft</string>
+    <string name="res_simbian">Es un sistema operativo de Nokia</string>
+    <string name="res_otros">Blackberry OS, Firefox OS</string>
+    <string name="res_default">nada</string>
+    <string name="camara">Camara</string>
+    <string name="bluetooth">Bluetooth</string>
+    <string name="sonido_dolby">Sonido Dolby</string>
+    <string name="res_camara">Cámara</string>
+    <string name="res_bluetooth">Bluetooth</string>
+    <string name="res_sonido_dolby">Sonido Dolby</string>
+    <string name="second_activity">Esta es mi segunda actividad</string>
+    <string name="btn_pulsame">Púlsame</string>
+    <string name="texto1">Mi primera etiqueta</string>
+    <string name="escribe_algo">Escribe algo</string>
+
+
+</resources>
